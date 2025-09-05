@@ -1,0 +1,19 @@
+package com.cua.order.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.UUID;
+
+@Builder
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class OrderResponse {
+    private UUID id;
+    private String productName;
+    private Double price;
+    private UserResponse userResponse;
+}
